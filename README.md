@@ -9,7 +9,7 @@ This project implements a **Fibonacci Heap (priority queue)** in Python for effi
 
 ## 📂 Documentation
 - [`docs/analysis.md`](./docs/analysis.md) → Complexity analysis, design trade-offs  
-- [`docs/decision.md`](./docs/decision.md) → Design decisions, algorithmic choices  
+- [`docs/design_decisions.md`](./docs/design_decisions.md) → Design decisions, algorithmic choices  
 
 ---
 
@@ -18,16 +18,19 @@ This project implements a **Fibonacci Heap (priority queue)** in Python for effi
 - **Barend** — extract_min + consolidate, heap_link (+ tests)  
 
 ---
-### Install dependencies
-pip install pytest
-pip install networkx matplotlib
+## Run the tests and demo
 
+From the repository root, install the test and visualization dependencies.
 
-### how to run 
+```bash
+python -m pip install pytest networkx matplotlib
+python -m pytest
 python -m scripts.demo_game
-  
-## Bonus: Live Visualization
-We added an optional live visualization using `matplotlib` + `networkx`.
+```
+
+In the demo, try `insert 8`, `insert 3`, then `min`. Use `viz on` to watch the heap change, `extract` to remove the minimum and `quit` to exit.
+
+[Heap implementation](src/fibonacci_heap.py) · [Tests](tests) · [Demo](scripts/demo_game.py)
 
 ## References 
 
